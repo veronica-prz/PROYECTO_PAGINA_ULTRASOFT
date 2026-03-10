@@ -1,0 +1,265 @@
+/* =========================================================
+   1. VARIABLES DE COLOR CORPORATIVAS DE ULTRASOFT
+   ========================================================= */
+:root {
+    --ultra-azul: #0066ff;    /* Azul fuerte del logo */
+    --ultra-gris: #555555;    /* Gris oscuro del logo */
+    --blanco: #ffffff;
+    --ultra-fondo: #f8f9fa;   /* Un gris casi blanco para fondos */
+}
+
+/* =========================================================
+   2. ESTILOS GENERALES Y FUENTE
+   ========================================================= */
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--ultra-gris);
+    background-color: var(--blanco); 
+}
+
+/* =========================================================
+   3. ESTILOS DE LA NAVBAR
+   ========================================================= */
+.navbar {
+    border-bottom: 2px solid var(--ultra-azul);
+    background-color: white !important;
+}
+
+.nav-link {
+    color: var(--ultra-gris) !important;
+    font-weight: 500;
+}
+
+.nav-link:hover {
+    color: var(--ultra-azul) !important;
+}
+
+/* =========================================================
+   4. ESTILOS DE LA SECCIÓN HERO (Presentación)
+   ========================================================= */
+.hero-section {
+    padding: 80px 0; 
+    background: linear-gradient(135deg, #ffffff 0%, #eef2f7 100%);
+}
+
+.hero-title {
+    font-size: 3rem; 
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+/* CONTROL DE LA IMAGEN: */
+.hero-img {
+    max-width: 80%; 
+    height: auto;
+    border-radius: 15px; 
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1); /* Sombra para que resalte */
+}
+
+/* =========================================================
+   5. BOTÓN "ULTRA"
+   ========================================================= */
+.btn-ultrasoft {
+    background-color: var(--ultra-azul);
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    font-weight: 600;
+    border-radius: 50px; 
+    box-shadow: 0 4px 15px rgba(0, 102, 255, 0.3);
+    transition: all 0.3s; 
+}
+
+.btn-ultrasoft:hover {
+    background-color: #004bbd; 
+    color: white;
+    transform: translateY(-2px); 
+}
+
+
+
+
+
+
+
+
+/* =========================================================
+   6. COLORES ATENUADOS DEL LOGO PARA ELEMENTOS SECUNDARIOS
+   ========================================================= */
+:root {
+    
+    --ultra-rojo-suave: #ffe6e6; 
+    --ultra-amarillo-suave: #fff9c4; 
+    --ultra-verde-suave: #e8f5e9; 
+    --ultra-celeste: #e3f2fd; 
+}
+
+/* Línea superior decorativa con los 4 colores */
+.linea-colores {
+    height: 4px;
+    width: 100%;
+    /* Degradado lineal de izquierda a derecha usando las variables */
+    background: linear-gradient(to right, var(--ultra-azul), var(--ultra-celeste), var(--ultra-verde-suave), var(--ultra-amarillo-suave), var(--ultra-rojo-suave));
+}
+
+/* Estilos para las insignias pequeñas de la sección Hero */
+.badge-soft-rojo { 
+    background-color: var(--ultra-rojo-suave); 
+    color: #d32f2f; /* Letra más oscura para que se lea bien */
+}
+.badge-soft-amarillo { 
+    background-color: var(--ultra-amarillo-suave); 
+    color: #f57f17; 
+}
+.badge-soft-verde { 
+    background-color: var(--ultra-verde-suave); 
+    color: #388e3c; 
+}
+
+
+
+
+
+
+
+/* =========================================================
+   7. SECCIÓN DE SERVICIOS
+   ========================================================= */
+.seccion-servicios {
+    padding: 80px 0;
+    background-color: var(--blanco);
+}
+
+/* Diseño base de la tarjeta */
+.tarjeta-servicio {
+    border: none;
+    border-radius: 15px; /* Esquinas redondeadas */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Prepara la animación */
+    height: 100%; /* para que todas las tarjetas midan lo mismo */
+}
+
+/* Al pasar el mouse la tarjeta se eleva y la sombra crece */
+.tarjeta-servicio:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+        /* Círculos de colores para los iconos */
+.icono-servicio {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+}
+
+.icono-azul { background-color: var(--ultra-celeste); color: var(--ultra-azul); }
+.icono-verde { background-color: var(--ultra-verde-suave); color: #2e7d32; }
+.icono-rojo { background-color: var(--ultra-rojo-suave); color: #c62828; }
+
+
+
+
+
+/* =========================================================
+   8. FOOTER
+   ========================================================= */
+
+.footer-ultrasoft {
+    background-color: #222222;
+    color: #cccccc; 
+    padding: 60px 0 20px 0; /* Espacio: 60px arriba, 20px abajo */
+}
+
+/* Estilo para los títulos de cada columna del footer */
+.footer-ultrasoft h5 {
+    color: var(--blanco);
+    font-weight: 600;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+/* Quitar los puntos de la lista y los márgenes por defecto */
+.footer-enlaces {
+    list-style: none; 
+    padding: 0;
+}
+
+.footer-enlaces li {
+    margin-bottom: 12px;
+}
+
+/* Estilo de los enlaces */
+.footer-enlaces a {
+    color: #cccccc;
+    text-decoration: none; 
+    transition: color 0.3s ease;
+}
+
+
+
+.footer-enlaces a:hover {
+    color: var(--ultra-azul);
+}
+
+
+/* Línea separadora para los derechos de autor */
+.footer-linea {
+    border-top: 1px solid #444444; /* Línea gris oscura */
+    margin-top: 40px;
+    padding-top: 20px;
+    text-align: center;
+    font-size: 0.85rem;
+}
+
+
+
+
+/* =========================================================
+   9. ESTADO ACTIVO DEL MENÚ Y BOTÓN HAMBURGUESA
+   ========================================================= */
+
+.navbar-nav .nav-link.active {
+    background-color: #e3f2fd !important;
+    color: #0066ff !important; 
+    border-radius: 8px !important;
+    font-weight: 700 !important;
+}
+
+/* Ocultar la flecha por defecto del menú desplegable */
+.dropdown-toggle::after {
+    display: none !important;
+}
+
+
+
+/* =========================================================
+   11. EFECTO DE NAVBAR TRANSLÚCIDA AL SCROLLEAR
+   ========================================================= */
+
+/* Estilo base de la navbar */
+.navbar {
+    background-color: #ffffff !important; 
+    border-bottom: 2px solid #0066ff !important;
+    transition: all 0.4s ease-in-out !important;
+}
+
+/* Estilo al hacer scroll */
+
+.navbar.navbar-scrolled {
+    background-color: rgba(255, 255, 255, 0.0) !important; /* Blanco al 0% */
+    
+    /* Efecto cristal / Desenfoque tecnológico */
+    backdrop-filter: blur(8px) saturate(180%) !important;
+    -webkit-backdrop-filter: blur(8px) saturate(180%) !important; 
+    
+    border-bottom-color: rgba(0, 102, 255, 0.4) !important; /* Borde azul suave */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08) !important; /* Sombreado */
+}
+
+
